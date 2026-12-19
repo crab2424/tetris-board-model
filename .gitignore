@@ -1,0 +1,4 @@
+final_work/analysis/fig/
+final_work/analysis/summary_*.csv
+__pycache__/
+.DS_Store

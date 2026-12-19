@@ -1,0 +1,92 @@
+{
+ "tag": "lv1_flat3_eps0",
+ "cpu": "lv1",
+ "seeds": [
+  1,
+  10
+ ],
+ "piecesMax": 1000,
+ "flat": 3,
+ "eps": 0,
+ "weights": {
+  "lineClear": 20,
+  "hole": -16,
+  "heightLimit": -5,
+  "heightDiff": -9,
+  "flat": 6,
+  "step1Good": 9,
+  "step1Bad": -6,
+  "step2Plus": -24,
+  "groundedBonus": 12,
+  "touchingBonus": 1,
+  "underSpace": -6,
+  "singleWell": 1,
+  "multiWell": -10
+ },
+ "games": [
+  {
+   "seed": 1,
+   "pieces": 172,
+   "lines": 51,
+   "gameOver": true
+  },
+  {
+   "seed": 2,
+   "pieces": 122,
+   "lines": 31,
+   "gameOver": true
+  },
+  {
+   "seed": 3,
+   "pieces": 108,
+   "lines": 26,
+   "gameOver": true
+  },
+  {
+   "seed": 4,
+   "pieces": 121,
+   "lines": 31,
+   "gameOver": true
+  },
+  {
+   "seed": 5,
+   "pieces": 142,
+   "lines": 39,
+   "gameOver": true
+  },
+  {
+   "seed": 6,
+   "pieces": 92,
+   "lines": 19,
+   "gameOver": true
+  },
+  {
+   "seed": 7,
+   "pieces": 88,
+   "lines": 17,
+   "gameOver": true
+  },
+  {
+   "seed": 8,
+   "pieces": 117,
+   "lines": 29,
+   "gameOver": true
+  },
+  {
+   "seed": 9,
+   "pieces": 85,
+   "lines": 17,
+   "gameOver": true
+  },
+  {
+   "seed": 10,
+   "pieces": 104,
+   "lines": 25,
+   "gameOver": true
+  }
+ ],
+ "wallMs": 537,
+ "cpuMs": 682,
+ "gameDir": "/Users/crab2424/Documents/tetra programming",
+ "createdAt": "2026-12-01T00:51:47.120Z"
+}
